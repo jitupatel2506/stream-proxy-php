@@ -1,0 +1,5 @@
+{
+  "name": "stream/proxy",
+  "description": "Simple PHP Stream Proxy",
+  "require": {}
+}
